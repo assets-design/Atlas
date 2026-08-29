@@ -1,0 +1,149 @@
+t=2026-07-31T11:33:52+0530 lvl=info msg="no configuration paths supplied"
+t=2026-07-31T11:33:52+0530 lvl=info msg="using configuration at default config path" path=C:\\Users\\Hasvanth\\AppData\\Local\\ngrok\\ngrok.yml
+t=2026-07-31T11:33:52+0530 lvl=info msg="open config file" path=C:\\Users\\Hasvanth\\AppData\\Local\\ngrok\\ngrok.yml err=nil
+t=2026-07-31T11:33:52+0530 lvl=info msg="FIPS 140 mode" enabled=false
+t=2026-07-31T11:33:52+0530 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2026-07-31T11:33:52+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T11:33:52+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T11:33:52+0530 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:5173 url=https://semisoft-postbox-deflector.ngrok-free.dev
+t=2026-07-31T11:33:57+0530 lvl=info msg=start pg=/api/tunnels id=fc20d09e56f3f3b2
+t=2026-07-31T11:33:57+0530 lvl=info msg=end pg=/api/tunnels id=fc20d09e56f3f3b2 status=200 dur=2.8386ms
+t=2026-07-31T11:34:20+0530 lvl=info msg="join connections" obj=join id=865e08c65538 l=[::1]:5173 r=[2405:201:c030:6876:b420:8ec2:e5a0:437c]:52374
+t=2026-07-31T11:34:20+0530 lvl=info msg="join connections" obj=join id=11d2a160bb1f l=[::1]:5173 r=[2405:201:c030:6876:b420:8ec2:e5a0:437c]:52380
+t=2026-07-31T11:34:20+0530 lvl=info msg="join connections" obj=join id=d81e6bc3282e l=[::1]:5173 r=[2405:201:c030:6876:b420:8ec2:e5a0:437c]:52382
+t=2026-07-31T11:34:21+0530 lvl=info msg="join connections" obj=join id=166ab913e878 l=[::1]:5173 r=[2405:201:c030:6876:b420:8ec2:e5a0:437c]:52386
+t=2026-07-31T11:34:21+0530 lvl=info msg="join connections" obj=join id=fe4ae4d77e90 l=[::1]:5173 r=[2405:201:c030:6876:b420:8ec2:e5a0:437c]:52388
+t=2026-07-31T11:34:53+0530 lvl=info msg=start pg=/api/tunnels id=954c0fd5bdbfdd80
+t=2026-07-31T11:34:53+0530 lvl=info msg=end pg=/api/tunnels id=954c0fd5bdbfdd80 status=200 dur=1.0574ms
+t=2026-07-31T11:35:02+0530 lvl=info msg=start pg=/api/tunnels id=1e27913d520f22da
+t=2026-07-31T11:35:02+0530 lvl=info msg=end pg=/api/tunnels id=1e27913d520f22da status=200 dur=503.8µs
+t=2026-07-31T12:33:15+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=274b58ec6aea clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-07-31T12:33:15+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-07-31T12:33:15+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T12:33:15+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T12:44:00+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8f94042dc45b clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-07-31T12:44:00+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-07-31T12:44:01+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T12:44:01+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T13:02:09+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=72407d7b3cb9 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-07-31T13:02:09+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-07-31T13:02:10+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T13:02:10+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T14:20:27+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=85391256a226 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-07-31T14:20:27+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read tcp [2405:201:c030:6876:b420:8ec2:e5a0:437c]:52128->[2406:da1a:e91:9302:6bbc:cc3d:8e60:4a99]:443: wsarecv: An existing connection was forcibly closed by the remote host."
+t=2026-07-31T14:20:29+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T14:20:29+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T15:04:03+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2b8aed784e4d clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-07-31T15:04:03+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-07-31T15:04:04+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T15:04:04+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T19:50:47+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=128926d18df5 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-07-31T19:50:47+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="write tcp [2405:201:c030:6876:b420:8ec2:e5a0:437c]:53126->[2406:da1a:e91:9300:403a:a280:b69a:91cf]:443: wsasend: An existing connection was forcibly closed by the remote host."
+t=2026-07-31T19:50:49+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T19:50:49+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T19:50:50+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:54:43+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:54:47+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:54:56+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T23:54:56+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T23:55:28+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read tcp [2406:b400:b4:3291:495a:bb50:e614:9d67]:57707->[2406:da1a:e91:9301:f1a3:66ed:d097:b95c]:443: wsarecv: An established connection was aborted by the software in your host machine."
+t=2026-07-31T23:55:28+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:55:28+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:55:29+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:55:31+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:55:35+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-07-31T23:55:44+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-07-31T23:55:44+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-07-31T23:55:50+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=10221687111e clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T04:50:57+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d7d25eba9ac7 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T04:50:58+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-08-01T04:51:00+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T04:51:00+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T11:32:03+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=5e02b3d36614 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T11:32:04+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="write tcp 192.168.0.9:59902->13.127.105.236:443: wsasend: An existing connection was forcibly closed by the remote host."
+t=2026-08-01T11:32:05+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T11:32:06+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T11:32:07+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T12:06:21+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T12:06:26+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T12:06:26+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T13:36:03+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3d69f9f65943 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T13:36:04+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="write tcp [2406:b400:b4:f628:6dde:61c4:32:2b49]:57072->[2406:da1a:e91:9300:403a:a280:b69a:91cf]:443: wsasend: An established connection was aborted by the software in your host machine."
+t=2026-08-01T13:36:05+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T13:36:06+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T13:36:08+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T13:36:08+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T14:09:10+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=a59ed4e12c53 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T14:09:10+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read tcp 192.168.0.3:51607->3.108.187.139:443: wsarecv: An existing connection was forcibly closed by the remote host."
+t=2026-08-01T14:09:13+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T14:09:13+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T14:09:57+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2ebb223d26ba clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T14:09:57+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read tcp 192.168.0.3:54911->13.233.205.122:443: wsarecv: An established connection was aborted by the software in your host machine."
+t=2026-08-01T14:09:58+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T14:09:58+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T15:03:55+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=bdfe9cbf3d6c clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T15:03:56+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read tcp [2406:b400:b4:f628:e17d:14c7:aab7:55ad]:50985->[2406:da1a:e91:9302:6bbc:cc3d:8e60:4a99]:443: wsarecv: An existing connection was forcibly closed by the remote host."
+t=2026-08-01T15:03:56+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T15:03:57+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T15:03:58+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T15:04:00+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T15:33:34+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T15:33:42+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T15:33:42+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T17:05:59+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=667350ea423a clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T17:05:59+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-08-01T17:06:09+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2026-08-01T17:06:09+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:06:10+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:06:12+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:06:16+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:06:24+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:06:40+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:07:10+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:07:41+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:08:11+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:24:57+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:31:21+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:31:55+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:33:40+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2026-08-01T17:34:12+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T17:34:12+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T18:12:53+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2875306db58e clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T18:12:53+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="write tcp 192.168.0.4:52411->3.108.166.207:443: wsasend: An existing connection was forcibly closed by the remote host."
+t=2026-08-01T18:12:55+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T18:12:55+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T20:33:59+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read tcp 192.168.0.4:60550->3.108.187.139:443: wsarecv: An existing connection was forcibly closed by the remote host."
+t=2026-08-01T20:33:59+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=68d1a85c1acb clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T20:34:01+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T20:34:01+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T21:21:05+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2b57b8d7b4eb clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T21:21:05+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read EOF from remote peer"
+t=2026-08-01T21:21:07+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T21:21:07+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T23:18:44+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read EOF from remote peer"
+t=2026-08-01T23:18:44+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3fb9ba50c769 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T23:18:46+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T23:18:46+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-01T23:20:27+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=5e70ef84f9ac clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-01T23:20:27+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read EOF from remote peer"
+t=2026-08-01T23:20:28+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-01T23:20:28+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-02T00:19:39+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read tcp 192.168.0.4:49302->13.233.205.122:443: wsarecv: An existing connection was forcibly closed by the remote host."
+t=2026-08-02T00:19:39+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=78a843d371a4 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-02T00:19:40+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-02T00:19:40+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-02T01:20:20+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=57900596f587 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-02T01:20:20+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-08-02T01:20:20+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-02T01:20:20+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-02T02:01:11+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=32be030706ff clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-02T02:01:11+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="session closed"
+t=2026-08-02T02:01:13+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-02T02:01:13+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-02T02:44:08+0530 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=5b4b067de0c8 clientid=64d5e1d71618cc523572b9f27ee2c809
+t=2026-08-02T02:44:08+0530 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=4545902742b5 err="read EOF from remote peer"
+t=2026-08-02T02:44:08+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-08-02T02:44:08+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-08-02T04:31:53+0530 lvl=info msg="received stop request" obj=app stopReq="{err:<nil> restart:false}"
+t=2026-08-02T04:31:53+0530 lvl=info msg="session closing" obj=tunnels.session err=nil
+t=2026-08-02T04:31:53+0530 lvl=info msg="accept failed" obj=tunnels.session obj=csess id=4545902742b5 err="reconnecting session closed"

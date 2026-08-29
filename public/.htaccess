@@ -1,0 +1,15 @@
+# SPA fallback for React Router (Apache / Hostinger shared hosting).
+# Vite copies public/ into dist/ on build.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+
+DirectoryIndex index.html
+Options -Indexes
